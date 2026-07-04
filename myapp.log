@@ -1,0 +1,45 @@
+2025-07-24T18:20:22.916+05:30  INFO 23984 --- [EduTrack] [main] com.eduTrack.EduTrack                    : Starting EduTrack using Java 23.0.1 with PID 23984 (C:\Users\Administrator\eclipse-workspace\eduTrack\target\classes started by Administrator in C:\Users\Administrator\eclipse-workspace\eduTrack)
+2025-07-24T18:20:22.924+05:30  INFO 23984 --- [EduTrack] [main] com.eduTrack.EduTrack                    : No active profile set, falling back to 1 default profile: "default"
+2025-07-24T18:20:24.752+05:30  INFO 23984 --- [EduTrack] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-24T18:20:24.829+05:30  INFO 23984 --- [EduTrack] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 2 JPA repository interfaces.
+2025-07-24T18:20:25.824+05:30  INFO 23984 --- [EduTrack] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2025-07-24T18:20:25.845+05:30  INFO 23984 --- [EduTrack] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-24T18:20:25.846+05:30  INFO 23984 --- [EduTrack] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-07-24T18:20:25.933+05:30  INFO 23984 --- [EduTrack] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-07-24T18:20:25.933+05:30  INFO 23984 --- [EduTrack] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2937 ms
+2025-07-24T18:20:26.067+05:30 DEBUG 23984 --- [EduTrack] [main] o.springframework.web.filter.CorsFilter  : Filter 'corsFilter' configured for use
+2025-07-24T18:20:26.784+05:30  INFO 23984 --- [EduTrack] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-24T18:20:26.820+05:30  INFO 23984 --- [EduTrack] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-24T18:20:27.288+05:30  INFO 23984 --- [EduTrack] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@248b2b61
+2025-07-24T18:20:27.291+05:30  INFO 23984 --- [EduTrack] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-24T18:20:28.651+05:30  INFO 23984 --- [EduTrack] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-24T18:20:28.662+05:30  WARN 23984 --- [EduTrack] [main] o.s.aop.framework.CglibAopProxy          : Unable to proxy interface-implementing method [public final void org.springframework.web.filter.OncePerRequestFilter.doFilter(jakarta.servlet.ServletRequest,jakarta.servlet.ServletResponse,jakarta.servlet.FilterChain) throws jakarta.servlet.ServletException,java.io.IOException] because it is marked as final, consider using interface-based JDK proxies instead.
+2025-07-24T18:20:28.662+05:30  WARN 23984 --- [EduTrack] [main] o.s.aop.framework.CglibAopProxy          : Unable to proxy interface-implementing method [public final void org.springframework.web.filter.GenericFilterBean.init(jakarta.servlet.FilterConfig) throws jakarta.servlet.ServletException] because it is marked as final, consider using interface-based JDK proxies instead.
+2025-07-24T18:20:29.442+05:30  INFO 23984 --- [EduTrack] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name authenticationService
+2025-07-24T18:20:29.644+05:30 DEBUG 23984 --- [EduTrack] [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 11 mappings in 'requestMappingHandlerMapping'
+2025-07-24T18:20:29.773+05:30 DEBUG 23984 --- [EduTrack] [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-07-24T18:20:30.001+05:30 DEBUG 23984 --- [EduTrack] [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-07-24T18:20:30.056+05:30 DEBUG 23984 --- [EduTrack] [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-07-24T18:20:30.363+05:30  INFO 23984 --- [EduTrack] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2025-07-24T18:20:30.375+05:30  INFO 23984 --- [EduTrack] [main] com.eduTrack.EduTrack                    : Started EduTrack in 8.203 seconds (process running for 14.552)
+2025-07-24T18:22:43.023+05:30  INFO 23984 --- [EduTrack] [http-nio-8082-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-24T18:22:43.023+05:30  INFO 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-24T18:22:43.023+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-07-24T18:22:43.023+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-07-24T18:22:43.025+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-07-24T18:22:43.025+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@509e4d53
+2025-07-24T18:22:43.025+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@3ce4b0a8
+2025-07-24T18:22:43.025+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-07-24T18:22:43.025+05:30  INFO 23984 --- [EduTrack] [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-07-24T18:22:43.183+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/auth/login?username=wcI1E4QNIOItP8bVXRE0vQ==&password=wcI1E4QNIOItP8bVXRE0vQ%3D%3D", parameters={masked}
+2025-07-24T18:22:43.187+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.eduTrack.controller.AuthenticationController#login(String, String)
+2025-07-24T18:22:43.862+05:30  INFO 23984 --- [EduTrack] [http-nio-8082-exec-1] com.eduTrack.config.JwtService           : Generating token for user: 123123
+2025-07-24T18:22:44.224+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2025-07-24T18:22:44.228+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.eduTrack.dto.AuthResponse@6f7dd62f]
+2025-07-24T18:22:44.249+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-07-24T18:23:41.840+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : POST "/auth/login?username=wcI1E4QNIOItP8bVXRE0vQ==&password=wcI1E4QNIOItP8bVXRE0vQ%3D%3D", parameters={masked}
+2025-07-24T18:23:41.843+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.eduTrack.controller.AuthenticationController#login(String, String)
+2025-07-24T18:23:41.855+05:30  INFO 23984 --- [EduTrack] [http-nio-8082-exec-5] com.eduTrack.config.JwtService           : Generating token for user: 123123
+2025-07-24T18:23:41.875+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-5] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json, text/plain, */*] and supported [application/json, application/*+json, application/yaml]
+2025-07-24T18:23:41.877+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-5] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.eduTrack.dto.AuthResponse@248f320f]
+2025-07-24T18:23:41.881+05:30 DEBUG 23984 --- [EduTrack] [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
